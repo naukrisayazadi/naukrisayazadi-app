@@ -47,7 +47,7 @@ const go = h => { if (location.hash === h) return render(); location.hash = h; }
 function chrome(me, route, page) {
   const a = (href, text, on) => html`<a href="${href}" class="${on ? 'on' : ''}">${text}</a>`;
   const premium = me?.premium;
-  put($('#top'), html`<div class="bar"><div class="wrap"><a class="brand" href="#/">NaukriSayAzadi</a>
+  put($('#top'), html`<div class="bar"><div class="wrap"><a class="brand" href="#/"><img src="/icons/logo.png" alt="">NaukriSayAzadi</a>
     ${LIVE.includes(route) || (route === 'admin' && !page) ? html`<button class="link refresh" data-refresh>↻ Refresh</button>` : ''}<nav class="main" aria-label="Main">
     ${a('#/', 'Home', route === '')}${a('#/performance', 'Performance', route === 'performance')}${a('#/about', 'About', route === 'about')}
     ${me ? html`${premium ? a('#/members', 'Members area') : a('#/account', 'My account')}${me.role === 'admin' ? a('#/admin', 'Admin', route === 'admin') : ''}<button class="link" data-out>Log out</button>`

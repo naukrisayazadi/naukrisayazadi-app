@@ -1,10 +1,10 @@
 // Keeps the app's own screens available on a weak connection.
 // It NEVER stores signals, member details or anything from the database:
 // only the files listed here (and the same site's static files) are cached.
-const CACHE = 'nsa-shell-v2';
+const CACHE = 'nsa-shell-v3';
 const SHELL = ['/', '/index.html', '/styles.css', '/config.js', '/manifest.webmanifest',
   '/js/app.js', '/js/api.js', '/js/ui.js', '/js/perf.js', '/js/public.js', '/js/member.js', '/js/admin.js', '/js/pwa.js',
-  '/icons/icon-192.png', '/icons/icon-512.png'];
+  '/icons/icon-192.png', '/icons/icon-512.png', '/icons/logo.png'];
 
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
