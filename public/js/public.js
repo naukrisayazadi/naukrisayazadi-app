@@ -10,9 +10,13 @@ const cta = () => html`<a class="btn" href="#/subscribe">JOIN NAUKRISAYAZADI PRE
   <a class="btn alt" target="_blank" rel="noopener" href="${wa('Assalam o Alaikum, I want to join NaukriSayAzadi Premium.')}">CONTACT US ON WHATSAPP</a>`;
 
 export async function home(el) {
-  put(el, html`<section class="hero"><div class="wrap"><h1>Wealth Begins Where Salary Ends.</h1>
-    <p>NaukriSayAzadi publishes Pakistan Stock Exchange trading ideas with defined entry, targets and stop-loss — and keeps a dated record of how every one of them turned out, wins and losses alike.</p>
-    ${cta()}<a class="btn alt" href="#/performance">View performance</a></div></section>
+  put(el, html`<section class="hero"><div class="wrap"><h1>Every Trade Deserves a Clear Plan.</h1>
+    <h2 class="sub-head">Defined Entry. Three Profit Targets. Clear Stop Loss.</h2>
+    <ul class="levels" aria-label="Every signal includes these five levels">
+      <li><span>ENTRY</span></li><li class="tp"><span>TP1</span></li><li class="tp"><span>TP2</span></li><li class="tp"><span>TP3</span></li><li class="sl"><span>STOP LOSS</span></li></ul>
+    <p>NaukriSayAzadi brings you structured Pakistan Stock Exchange trading ideas with clear Entry, TP1, TP2, TP3 and Stop Loss levels — backed by a transparent, dated performance record of wins and losses.</p>
+    ${cta()}<a class="btn alt" href="#/performance">View performance</a>
+    <p class="tagline">Wealth Begins Where Salary Ends.</p></div></section>
   <div class="wrap"><h2>How it works</h2><div class="grid">
     <div class="card"><h3>Every call is recorded</h3><p>Each signal is time-stamped when published. Signals cannot be deleted, and corrections are kept alongside the original.</p></div>
     <div class="card"><h3>Members see the full plan</h3><p>Entry range, TP1, TP2, TP3, stop-loss, analysis and every later update.</p></div>
