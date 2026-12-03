@@ -77,3 +77,19 @@ dl dd{font-variant-numeric:tabular-nums}a.card dl{font-size:1.08rem;row-gap:.35r
   td.wrapcell{min-width:0;display:block}td:empty{display:none}
 }
 .menu a{display:block;padding:.9rem 1rem;border-bottom:1px solid var(--line);text-decoration:none}
+
+/* ---------- Homepage hero ---------- */
+.hero h1{font-size:clamp(1.9rem,6.2vw,3rem);max-width:20ch;margin-bottom:.5rem}
+.hero .sub-head{font:600 clamp(1rem,3.4vw,1.35rem)/1.35 var(--sans);color:#fff;margin:0 0 1.2rem;max-width:44ch;text-wrap:balance}
+.levels{list-style:none;margin:0 0 1.3rem;padding:0;display:grid;grid-template-columns:repeat(5,1fr);gap:10px;max-width:760px}
+.levels li{border:1px solid var(--gold);border-top-width:3px;border-radius:6px;background:rgba(201,162,75,.1);padding:.9rem .3rem;text-align:center;min-width:0}
+.levels li span{font:700 clamp(.95rem,2.2vw,1.15rem)/1.2 var(--mono);letter-spacing:.04em;color:var(--gold2)}
+.levels li.tp{border-top-color:var(--up)}.levels li.sl{border-top-color:var(--down)}.levels li.sl span{color:#ff8a8a}
+.hero .tagline{margin:1.4rem 0 0;font:italic .95rem var(--serif);color:var(--gold2);opacity:.9}
+@media (max-width:520px){
+  .levels{grid-template-columns:repeat(6,1fr);gap:8px}
+  .levels li{grid-column:span 2;padding:.7rem .2rem}
+  .levels li:nth-child(4){grid-column:2/4}.levels li:nth-child(5){grid-column:4/6}
+  .levels li span{font-size:.9rem}
+}
+@media (max-width:360px){.levels li span{font-size:.78rem;letter-spacing:0}}
